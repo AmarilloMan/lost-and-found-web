@@ -1,0 +1,10 @@
+[build]
+  command = "npm run build"
+  # Angular's application builder writes the browser bundle here
+  publish = "dist/lost-and-found-web/browser"
+
+# Client-side routing: serve index.html for deep links like /contact or /auth/login
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
